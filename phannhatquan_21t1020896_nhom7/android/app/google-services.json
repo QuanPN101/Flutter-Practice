@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "226518465822",
+    "project_id": "phannhatquan-21t1020896-nhom7",
+    "storage_bucket": "phannhatquan-21t1020896-nhom7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226518465822:android:05a3cbb47d964ffe761d0f",
+        "android_client_info": {
+          "package_name": "com.example.phannhatquan_21t1020896_nhom7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwE9lbHUdWPQTo-R7t_QEexZugPDY-LRE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
